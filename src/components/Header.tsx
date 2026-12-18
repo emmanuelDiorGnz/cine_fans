@@ -57,7 +57,7 @@ export const Header: React.FC<HeaderProps> = ({
       const el = document.getElementById(type === 'all' ? 'lo-mas-visto' : 'catalogo');
       el?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     } else {
-      const url = type === 'all' ? '/index.html' : `/index.html?tipo=${type}#catalogo`;
+      const url = type === 'all' ? './index.html' : `./index.html?tipo=${type}#catalogo`;
       window.location.href = url;
     }
   };
@@ -72,8 +72,8 @@ export const Header: React.FC<HeaderProps> = ({
     } else {
       const url =
         category === 'Todas'
-          ? '/index.html#catalogo'
-          : `/index.html?categoria=${encodeURIComponent(category)}#catalogo`;
+          ? './index.html#catalogo'
+          : `./index.html?categoria=${encodeURIComponent(category)}#catalogo`;
       window.location.href = url;
     }
   };
@@ -83,7 +83,7 @@ export const Header: React.FC<HeaderProps> = ({
       <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-8 px-6 py-4">
         {/* Zone 1: Single-element Brand Wordmark */}
         <a
-          href="/index.html"
+          href="./index.html"
           onClick={(e) => {
             if (currentPage === 'home' && onSelectType && onSelectCategory) {
               e.preventDefault();
@@ -215,7 +215,7 @@ export const Header: React.FC<HeaderProps> = ({
             </button>
           ) : (
             <a
-              href="/index.html"
+              href="./index.html"
               className="hidden md:inline-flex items-center rounded-lg bg-[#F2B705] px-4 py-2 text-xs font-semibold text-[#09090B] transition-colors duration-150 hover:bg-[#FACC15] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F2B705]"
             >
               Explorar catálogo

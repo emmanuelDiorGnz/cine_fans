@@ -2,7 +2,9 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Search, X } from 'lucide-react';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { PosterCard } from './components/PosterCard';
+import { PWAInstallButton } from './components/PWAInstallButton';
 import {
   CATALOG_TITLES,
   CINEMA_CATEGORIES,
@@ -176,6 +178,7 @@ export default function App() {
                 >
                   Explorar por categorías
                 </a>
+                <PWAInstallButton />
               </div>
             </div>
 
@@ -378,6 +381,7 @@ export default function App() {
       </main>
 
       <Footer />
+      <OfflineIndicator />
     </div>
   );
 }

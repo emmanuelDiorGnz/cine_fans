@@ -12,7 +12,7 @@ interface PosterCardProps {
 export const PosterCard: React.FC<PosterCardProps> = ({ item, priority = false, rankLabel }) => {
   return (
     <a
-      href={`/detalle.html?id=${encodeURIComponent(item.id)}`}
+      href={`./detalle.html?id=${encodeURIComponent(item.id)}`}
       className="group block focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F2B705]"
     >
       <PosterVisual item={item} priority={priority} />

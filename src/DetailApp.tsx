@@ -2,8 +2,10 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, ArrowUpRight, Check, Film, MonitorPlay } from 'lucide-react';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { PosterCard } from './components/PosterCard';
 import { PosterVisual } from './components/PosterVisual';
+import { PWAInstallButton } from './components/PWAInstallButton';
 import { CATALOG_TITLES, getTitleById, PLATFORMS } from './data/catalog';
 
 type OfferFilter = 'all' | 'subscription' | 'transactional';
@@ -48,7 +50,7 @@ export default function DetailApp() {
         {/* Back Breadcrumb */}
         <div className="mb-8 flex flex-wrap items-center justify-between gap-4 border-b border-[#27272A] pb-5">
           <a
-            href="/index.html"
+            href="./index.html"
             className="inline-flex items-center gap-2 text-sm font-medium text-[#D4D4D8] transition-colors hover:text-[#F2B705] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F2B705]"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
@@ -135,6 +137,7 @@ export default function DetailApp() {
                 <MonitorPlay className="h-4 w-4" aria-hidden="true" />
                 <span>Ver todas las plataformas ({item.platforms.length})</span>
               </a>
+              <PWAInstallButton />
               <span className="text-xs text-[#A1A1AA]">
                 Géneros: {item.tags.join(' · ')}
               </span>
@@ -388,7 +391,7 @@ export default function DetailApp() {
                 </h2>
               </div>
               <a
-                href={`/index.html?categoria=${encodeURIComponent(item.category)}#catalogo`}
+                href={`./index.html?categoria=${encodeURIComponent(item.category)}#catalogo`}
                 className="text-sm font-medium text-[#D4D4D8] hover:text-[#F2B705] whitespace-nowrap"
               >
                 Ver categoría completa →
@@ -405,6 +408,7 @@ export default function DetailApp() {
       </main>
 
       <Footer />
+      <OfflineIndicator />
     </div>
   );
 }

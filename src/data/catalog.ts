@@ -1,3 +1,10 @@
+import posterBearImg from '../assets/images/poster_bear_kitchen_1797593282243.jpg';
+import posterDuneImg from '../assets/images/poster_dune_desert_1797593283406.jpg';
+import posterOppenheimerImg from '../assets/images/poster_oppenheimer_atomic_1797593281481.jpg';
+import posterParasiteImg from '../assets/images/poster_parasite_architecture_1797593283391.jpg';
+import posterSeveranceImg from '../assets/images/poster_severance_office_1797593281973.jpg';
+import posterShogunImg from '../assets/images/poster_shogun_samurai_1797593281709.jpg';
+
 export type MediaType = 'pelicula' | 'serie';
 
 export type CinemaCategory =
@@ -313,7 +320,7 @@ export const CATALOG_TITLES: CatalogTitle[] = [
     curatorialNote:
       'Fotografía monumental de Greig Fraser en formato 70 mm y diseño sonoro de referencia absoluta para disfrutar en pantalla grande o en 4K HDR.',
     mostWatchedRank: 1,
-    posterImage: '/src/assets/images/poster_dune_desert_1797593283406.jpg',
+    posterImage: posterDuneImg,
     posterTheme: {
       bgFrom: '#2D1606',
       bgTo: '#09090B',
@@ -367,7 +374,7 @@ export const CATALOG_TITLES: CatalogTitle[] = [
     curatorialNote:
       'Montaje implacable de Jennifer Lame y partitura hipnótica de Ludwig Göransson en una obra que alterna el celuloide en color y el blanco y negro IMAX.',
     mostWatchedRank: 2,
-    posterImage: '/src/assets/images/poster_oppenheimer_atomic_1797593281481.jpg',
+    posterImage: posterOppenheimerImg,
     posterTheme: {
       bgFrom: '#29150A',
       bgTo: '#09090B',
@@ -421,7 +428,7 @@ export const CATALOG_TITLES: CatalogTitle[] = [
     curatorialNote:
       'Palma de Oro en Cannes y ganadora de cuatro premios Óscar: una precisión arquitectónica puesta al servicio de la sátira social y el suspense puro.',
     mostWatchedRank: 3,
-    posterImage: '/src/assets/images/poster_parasite_architecture_1797593283391.jpg',
+    posterImage: posterParasiteImg,
     posterTheme: {
       bgFrom: '#0E1F1D',
       bgTo: '#09090B',
@@ -473,7 +480,7 @@ export const CATALOG_TITLES: CatalogTitle[] = [
     curatorialNote:
       'Diseño de producción brutalista y simetría inquietante para una de las fábulas corporativas más originales de la televisión contemporánea.',
     mostWatchedRank: 1,
-    posterImage: '/src/assets/images/poster_severance_office_1797593281973.jpg',
+    posterImage: posterSeveranceImg,
     posterTheme: {
       bgFrom: '#0A221D',
       bgTo: '#09090B',
@@ -514,7 +521,7 @@ export const CATALOG_TITLES: CatalogTitle[] = [
     curatorialNote:
       'Rigor histórico deslumbrante, dirección artística artesanal y actuaciones memorables encabezadas por Hiroyuki Sanada y Anna Sawai.',
     mostWatchedRank: 2,
-    posterImage: '/src/assets/images/poster_shogun_samurai_1797593281709.jpg',
+    posterImage: posterShogunImg,
     posterTheme: {
       bgFrom: '#0F172A',
       bgTo: '#09090B',
@@ -555,7 +562,7 @@ export const CATALOG_TITLES: CatalogTitle[] = [
     curatorialNote:
       'Plano secuencia visceral, montaje rítmico y una exploración honesta del duelo, la vocación y el perfeccionismo.',
     mostWatchedRank: 3,
-    posterImage: '/src/assets/images/poster_bear_kitchen_1797593282243.jpg',
+    posterImage: posterBearImg,
     posterTheme: {
       bgFrom: '#1C140D',
       bgTo: '#09090B',
