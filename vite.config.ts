@@ -8,6 +8,12 @@ export default defineConfig(() => {
   return {
     base: './',
     plugins: [
+      {
+        name: 'strip-gh-pages-redirect',
+        transformIndexHtml(html) {
+          return html.replace(/<script data-gh-pages-redirect>[\s\S]*?<\/script>\s*/g, '');
+        },
+      },
       react(),
       tailwindcss(),
       VitePWA({
